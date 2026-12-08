@@ -6,6 +6,7 @@ This repository contains my assignment notebooks and code for the Data Science &
 
 - Week 1: Creating Github Repository- Already did
 - [Week 2: Data and Feature Engineering Completed Final](./Assignment_1/2_01_data_and_feature_engineering_in_pandas_COMPLETED.ipynb)
+- [Week 3: Pandas- Joining and merging dataframes Completed Final](https://github.com/Advikkotawala/AdvikKotawala-DataScience-GenAI-Submissions/blob/main/2_02_Joining_DataFrames-%20completed%20.ipynb)
 - [Week 4: Decision Trees Completed Final ](https://github.com/Advikkotawala/AdvikKotawala-DataScience-GenAI-Submissions/blob/main/5_02_Modelling_Hackathon.ipynb)
 - [Week 5: Modelling Hackathon Completed Final](./5_02_Modelling_Hackathon.ipynb)
 - [Week 6: Dense Neural Network Completed Final](https://github.com/Advikkotawala/AdvikKotawala-DataScience-GenAI-Submissions/blob/main/6_02_DNN_101-2.ipynb)
