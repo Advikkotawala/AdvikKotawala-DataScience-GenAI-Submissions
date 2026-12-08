@@ -6,6 +6,7 @@ This repository contains my assignment notebooks and code for the Data Science &
 
 - [Assignment 1: Data and Feature Engineering](./Assignment_1/2_01_data_and_feature_engineering_in_pandas_COMPLETED.ipynb)
 - [Assignment 4: Modelling Hackathon](./5_02_Modelling_Hackathon.ipynb)
+- [In-Class Test: Advik Final Submission](<https://github.com/Advikkotawala/AdvikKotawala-DataScience-GenAI-Submissions/blob/main/Advik_Kotawala_(u5737239)_IB2AD0_class_test_final_.ipynb>)
 
 ## License
 
