@@ -9,6 +9,7 @@ This repository contains my assignment notebooks and code for the Data Science &
 - [Week 5: Modelling Hackathon Completed Final](./5_02_Modelling_Hackathon.ipynb)
 - [Week 6: Dense Neural Network Completed Final](https://github.com/Advikkotawala/AdvikKotawala-DataScience-GenAI-Submissions/blob/main/6_02_DNN_101-2.ipynb)
 - [Week 7: Exploratory Data Analysis Chosen Completed Final](https://github.com/Advikkotawala/AdvikKotawala-DataScience-GenAI-Submissions/blob/main/7_01_Exploratory_Data_Analysis_Salary_Completed%20.ipynb)
+- [Week 8: Transformers- Backbone and Fine-tuning Completed Final](https://github.com/Advikkotawala/AdvikKotawala-DataScience-GenAI-Submissions/blob/main/8_01_Transformer_Backbone_and_Finetuning-2%20FInal%20.ipynb)
 - [In-Class Test: Advik Final Submission](<https://github.com/Advikkotawala/AdvikKotawala-DataScience-GenAI-Submissions/blob/main/Advik_Kotawala_(u5737239)_IB2AD0_class_test_final_.ipynb>)
 
 ## License
